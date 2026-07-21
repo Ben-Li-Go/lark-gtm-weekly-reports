@@ -1,0 +1,6 @@
+interface:
+  display_name: "飞书GTM反馈周报"
+  short_description: "从飞书问题表生成带路标图、健康度和异常提醒的飞书周报"
+  default_prompt: "Use $lark-gtm-weekly-reports to read the configured Feishu GTM issue sheet, update generated titles and health status, and create or update this week's Feishu weekly report with an embedded roadmap whiteboard."
+policy:
+  allow_implicit_invocation: true
